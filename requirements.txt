@@ -1,11 +1,2 @@
-tkinter
-re
-os
-json
-threading
-time
-pathlib
-keyword
-importlib
-ast
-
+# Nobu has no third-party dependencies.
+# It needs Python 3 with tkinter, which ships with the standard Windows and macOS installers.

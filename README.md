@@ -28,10 +28,7 @@ To use Nobu, ensure you have Python 3.x installed on your system. Follow these s
    cd Nobu
    ```
 
-2. Install the required dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
+2. No extra packages are needed. Nobu uses only the Python standard library; on Linux you may need to install tkinter (for example `sudo apt install python3-tk`).
 
 3. Run the editor:
    ```bash
